@@ -13,4 +13,4 @@ sub start
     (gosub my_func)
 endsub
 ```
-Just as simple as that. What our function does, is push a string onto the stack and call "println". Then on its way to leave it drops the string, making it possible to be called without worrying about the stack. Then we've called our function by writing "gosub my_func".
+Just as simple as that. What our function does, is push a string onto the stack and call "println". Then on its way to leave it drops the string, making it possible to be called without worrying about the stack. Then we've called our function by writing `gosub my_func`.
